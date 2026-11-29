@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/thustlincrazyy/DSA/tree/master/0031-next-permutation) |
 | [0049-group-anagrams](https://github.com/thustlincrazyy/DSA/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/thustlincrazyy/DSA/tree/master/0217-contains-duplicate) |
+| [0238-product-of-array-except-self](https://github.com/thustlincrazyy/DSA/tree/master/0238-product-of-array-except-self) |
 | [0347-top-k-frequent-elements](https://github.com/thustlincrazyy/DSA/tree/master/0347-top-k-frequent-elements) |
 ## Hash Table
 |  |
@@ -52,4 +53,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/thustlincrazyy/DSA/tree/master/0009-palindrome-number) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/thustlincrazyy/DSA/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
