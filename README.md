@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0031-next-permutation](https://github.com/thustlincrazyy/DSA/tree/master/0031-next-permutation) |
 | [0049-group-anagrams](https://github.com/thustlincrazyy/DSA/tree/master/0049-group-anagrams) |
+| [0073-set-matrix-zeroes](https://github.com/thustlincrazyy/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0217-contains-duplicate](https://github.com/thustlincrazyy/DSA/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/thustlincrazyy/DSA/tree/master/0238-product-of-array-except-self) |
 | [0347-top-k-frequent-elements](https://github.com/thustlincrazyy/DSA/tree/master/0347-top-k-frequent-elements) |
@@ -13,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/thustlincrazyy/DSA/tree/master/0049-group-anagrams) |
+| [0073-set-matrix-zeroes](https://github.com/thustlincrazyy/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0217-contains-duplicate](https://github.com/thustlincrazyy/DSA/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/thustlincrazyy/DSA/tree/master/0347-top-k-frequent-elements) |
 ## Sorting
@@ -57,4 +59,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/thustlincrazyy/DSA/tree/master/0238-product-of-array-except-self) |
+## Matrix
+|  |
+| ------- |
+| [0073-set-matrix-zeroes](https://github.com/thustlincrazyy/DSA/tree/master/0073-set-matrix-zeroes) |
 <!---LeetCode Topics End-->
