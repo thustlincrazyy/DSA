@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/thustlincrazyy/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0217-contains-duplicate](https://github.com/thustlincrazyy/DSA/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/thustlincrazyy/DSA/tree/master/0238-product-of-array-except-self) |
+| [0268-missing-number](https://github.com/thustlincrazyy/DSA/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/thustlincrazyy/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0485-max-consecutive-ones](https://github.com/thustlincrazyy/DSA/tree/master/0485-max-consecutive-ones) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/thustlincrazyy/DSA/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
@@ -18,12 +19,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/thustlincrazyy/DSA/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/thustlincrazyy/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0217-contains-duplicate](https://github.com/thustlincrazyy/DSA/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/thustlincrazyy/DSA/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/thustlincrazyy/DSA/tree/master/0347-top-k-frequent-elements) |
 ## Sorting
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/thustlincrazyy/DSA/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/thustlincrazyy/DSA/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/thustlincrazyy/DSA/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/thustlincrazyy/DSA/tree/master/0347-top-k-frequent-elements) |
 ## Divide and Conquer
 |  |
@@ -58,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/thustlincrazyy/DSA/tree/master/0009-palindrome-number) |
+| [0268-missing-number](https://github.com/thustlincrazyy/DSA/tree/master/0268-missing-number) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -66,4 +70,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/thustlincrazyy/DSA/tree/master/0073-set-matrix-zeroes) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/thustlincrazyy/DSA/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/thustlincrazyy/DSA/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
